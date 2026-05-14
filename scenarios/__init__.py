@@ -1,0 +1,1 @@
+from .the_news import LINES, VOICE_PAIRS, SCENARIO_ID, SCENARIO_LABEL
