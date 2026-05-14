@@ -22,7 +22,7 @@ This is the code we used for the [Best TTS Model in 2026 blind benchmark](https:
 Clone the repo and create a virtual environment:
 
 ```bash
-git clone https://github.com/<your-org>/tts-eval.git
+git clone https://github.com/ritza-co/tts-eval.git
 cd tts-eval
 python -m venv .venv
 source .venv/bin/activate
